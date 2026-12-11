@@ -1,4 +1,4 @@
-# Nova Studio — site vitrine (site de test)
+# Nova Studio : site vitrine (site de test)
 
 Site vitrine d'une page, **responsive**, en HTML / CSS / JavaScript pur (aucune installation requise).
 
